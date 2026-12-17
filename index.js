@@ -437,12 +437,11 @@ async function ensureStarterPackPanel() {
       .setTitle(title)
       .setDescription(
         '**Pakiet startowy dla nowych organizacji:**\n\n' +
-        '🚙 **x2 SUV**\n' +
-        '🚗 **x3 Sedany**\n' +
-        '🏍️ **x2 Motocykle**\n' +
-        '💵 **25 000$**\n' +
-        '🔫 **x3 Pistolety** *(do wyboru)*\n' +
-        '📦 **x150 Amunicji**\n\n' +
+        '🏍️ **x1 Motocykl**\n' +
+        '🚙 **x1 SUV**\n' +
+        '🚗 **x1 Sedan**\n' +
+        '💵 **15 000$**\n' +
+        '🗡️ **x4 Broni białej** *(do wyboru)*\n\n' +
         '━━━━━━━━━━━━━━━━━━━━\n\n' +
         '**📩 ODBIÓR STARTER PACKA**\n' +
         'Aby odebrać Starter Pack, otwórz ticket na kanale <#1519136441563611346>.'
@@ -486,16 +485,13 @@ async function ensureGangStarterPackPanel() {
       .setTitle(title)
       .setDescription(
         '**Pakiet startowy dla nowych gangów:**\n\n' +
-        '🚘 **x3 LowRider**\n' +
-        '🚗 **x1 Sedan**\n' +
-        '🏍️ **x2 Motocykle**\n' +
+        '🚘 **x1 LowRider**\n' +
         '🚙 **x1 SUV**\n' +
-        '💵 **20 000$**\n' +
-        '🗡️ **x5 Broni białej** *(do wyboru)*\n' +
-        '🔫 **x1 Pistolet** *(do wyboru)*\n' +
-        '📦 **x50 Amunicji**\n' +
-        '🎨 **x10 Spray**\n' +
-        '🧽 **x10 Zmywaczy do Sprayu**\n\n' +
+        '🏍️ **x1 Motocykl**\n' +
+        '💵 **10 000$**\n' +
+        '🗡️ **x3 Broni białej** *(do wyboru)*\n' +
+        '🎨 **x5 Spray**\n' +
+        '🧽 **x5 Zmywaczy do Sprayu**\n\n' +
         '━━━━━━━━━━━━━━━━━━━━\n\n' +
         '**📩 ODBIÓR STARTER PACKA**\n' +
         'Aby odebrać Starter Pack, otwórz ticket na kanale <#1519136441563611346>.'
