@@ -678,7 +678,7 @@ async function ensureCrimeRulesPanel() {
 
 **3.1.** Każdy napad musi zostać przeprowadzony przy użyciu odpowiednich mechanik serwera.
 
-**3.2.** Zabrania się rozpoczynania napadów tylko po to, aby sprowokować LSPD/LSSD do strzelaniny.
+**3.2.** Zabrania się rozpoczynania napadów tylko po to, aby sprowokować LSPD do strzelaniny.
 
 **3.3.** Żądania podczas negocjacji muszą być realistyczne i możliwe do wykonania.
 
@@ -694,7 +694,7 @@ async function ensureCrimeRulesPanel() {
 
 **3.9.** Podczas wszystkich napadów obowiązują limity określone w §10.
 
-**3.10.** Po rozpoczęciu aktywnej interwencji LSPD/LSSD zabrania się uzupełniania broni, pancerzy i wyposażenia przeznaczonego do prowadzenia napadu.
+**3.10.** Po rozpoczęciu aktywnej interwencji LSPD zabrania się uzupełniania broni, pancerzy i wyposażenia przeznaczonego do prowadzenia napadu.
 
 **3.11.** Celem napadu powinno być wykonanie napadu i ucieczka, a nie automatyczne doprowadzenie do wymiany ognia.`,
 
@@ -714,7 +714,7 @@ async function ensureCrimeRulesPanel() {
 
 **4.7.** Zabrania się wymuszania informacji, których postać nie może posiadać.
 
-**4.8.** Zabrania się porywania funkcjonariuszy LSPD/LSSD do akcji hostylnej, jeśli na służbie znajduje się mniej niż **5 funkcjonariuszy**. Wyjątkiem jest sytuacja, w której funkcjonariusze sami rozpoczynają akcję.
+**4.8.** Zabrania się porywania funkcjonariuszy LSPD do akcji hostylnej, jeśli na służbie znajduje się mniej niż **5 funkcjonariuszy**. Wyjątkiem jest sytuacja, w której funkcjonariusze sami rozpoczynają akcję.
 
 **4.9.** Zabrania się porywania EMS, jeżeli na służbie znajduje się mniej niż **5 medyków**, chyba że sami rozpoczną sytuację hostylną.
 
@@ -753,11 +753,11 @@ async function ensureCrimeRulesPanel() {
 
 **5.13.** Konflikty powinny być rozwijane również poprzez negocjacje, groźby IC i inne formy RP.`,
 
-      `## §6. INTERAKCJE Z LSPD/LSSD/BCSO
+      `## §6. INTERAKCJE Z LSPD
 
 **6.1.** Zabrania się bezpodstawnego prowokowania funkcjonariuszy w celu rozpoczęcia pościgu lub strzelaniny.
 
-**6.2.** Sama obecność lub interwencja LSPD/LSSD/BCSO nie jest powodem do otwarcia ognia.
+**6.2.** Sama obecność lub interwencja LSPD nie jest powodem do otwarcia ognia.
 
 **6.3.** Atak na funkcjonariuszy musi wynikać z konkretnej sytuacji RP.
 
@@ -767,17 +767,17 @@ async function ensureCrimeRulesPanel() {
 
 **6.6.** Zabrania się wywoływania kolejnych interwencji policyjnych wyłącznie dla prowadzenia ciągłych walk.
 
-**6.7.** LSPD/LSSD/BCSO mają zakaz wjeżdżania na aktywną Red Zone podczas trwającej wymiany ognia pomiędzy organizacjami.
+**6.7.** LSPD mają zakaz wjeżdżania na aktywną Red Zone podczas trwającej wymiany ognia pomiędzy organizacjami.
 
-**6.8.** LSPD/LSSD/BCSO mogą reagować na handel narkotykami, przestępstwa, podejrzane działania, strzały, porwania, napady oraz inne zdarzenia wymagające interwencji.
+**6.8.** LSPD mogą reagować na handel narkotykami, przestępstwa, podejrzane działania, strzały, porwania, napady oraz inne zdarzenia wymagające interwencji.
 
-**6.9.** Interwencja LSPD/LSSD/BCSO na terenach organizacji powinna być proporcjonalna do sytuacji.
+**6.9.** Interwencja LSPD na terenach organizacji powinna być proporcjonalna do sytuacji.
 
 **6.10.** Ucieczka na Red Zone nie kończy wcześniej rozpoczętego pościgu.
 
 **6.11.** Zabrania się wykorzystywania Red Zone jako bezpiecznej strefy chroniącej przed konsekwencjami wcześniejszej akcji.
 
-**6.12.** Po zakończonej wojnie gangów, strzelaninie lub większym konflikcie LSPD/LSSD może wkroczyć na teren i zatrzymać uczestników obu stron.
+**6.12.** Po zakończonej wojnie gangów, strzelaninie lub większym konflikcie LSPD może wkroczyć na teren i zatrzymać uczestników obu stron.
 
 **6.13.** Zasada z punktu 6.12 dotyczy zarówno organizacji, która wygrała, jak i tej, która przegrała.
 
@@ -797,7 +797,7 @@ async function ensureCrimeRulesPanel() {
 
 **7.6.** Zabrania się wielokrotnego okradania tej samej osoby bez powodu.
 
-**7.7.** Zabrania się okradania graczy podczas nielegalnych transakcji. Wyjątek stanowią działania LSPD/LSSD.
+**7.7.** Zabrania się okradania graczy podczas nielegalnych transakcji. Wyjątek stanowią działania LSPD.
 
 **7.8.** LootRP, czyli zabieranie przedmiotów bez odpowiedniego odegrania sytuacji, jest zabronione.`,
 
@@ -827,7 +827,7 @@ async function ensureCrimeRulesPanel() {
 
 **8.8.** Status Green Zone nie chroni warsztatu mechanicznego w sytuacji, gdy osoby znajdujące się na jego terenie rozpoczną lub będą kontynuować działalność przestępczą, strzelaninę, atak na służby, porwanie lub inną akcję hostylną.
 
-**8.9.** Jeżeli na terenie warsztatu prowadzona jest aktywna działalność Crime lub dochodzi do strzelaniny albo innego poważnego przestępstwa, **LSPD/LSSD/BCSO mają prawo wkroczyć na teren warsztatu i przeprowadzić interwencję**.
+**8.9.** Jeżeli na terenie warsztatu prowadzona jest aktywna działalność Crime lub dochodzi do strzelaniny albo innego poważnego przestępstwa, **LSPD mają prawo wkroczyć na teren warsztatu i przeprowadzić interwencję**.
 
 **8.10.** W przypadku poważnych lub powtarzających się naruszeń prawa na terenie warsztatu, wykorzystywania firmy do działalności przestępczej albo świadomego wspierania Crime, **DOJ może w ramach prowadzonego RP czasowo zawiesić działalność lub zamknąć warsztat mechaniczny**.
 
@@ -876,7 +876,7 @@ async function ensureCrimeRulesPanel() {
 
       `## §10. LIMITY AKCJI
 
-### Rodzaj akcji — Crime / LSPD-LSSD-BCSO
+### Rodzaj akcji — Crime / LSPD
 
 **Konwój:** 10 / 12
 
@@ -910,7 +910,7 @@ async function ensureCrimeRulesPanel() {
 
 **10.7.** Nieoficjalne organizacje mogą uczestniczyć w akcjach hostylnych w maksymalnie **5 osób**.
 
-**10.8.** W pościgu za jednym pojazdem liczba jednostek LSPD/LSSD powinna być proporcjonalna do skali zagrożenia.
+**10.8.** W pościgu za jednym pojazdem liczba jednostek LSPD powinna być proporcjonalna do skali zagrożenia.
 
 **10.9.** Zabrania się dołączania nadmiernej liczby patroli do pościgu za jednym pojazdem bez konkretnego powodu.
 
