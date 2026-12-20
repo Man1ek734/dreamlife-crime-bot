@@ -1348,6 +1348,15 @@ client.on(Events.GuildMemberAdd, async member => {
 client.on(Events.MessageCreate, async message => {
   await antyraid.handleMessage(message).catch(error => console.error('Błąd Anti-Raid wiadomości:', error));
 
+  if (
+    message.guild &&
+    !message.author?.bot &&
+    !message.system &&
+    message.channel?.topic?.includes('ticketOwner:')
+  ) {
+    await message.reply('Darku wali teraz konia').catch(() => {});
+  }
+
   if (message.guild && !message.author?.bot && !message.system) {
     messageCache.set(message.id, {
       content: message.content,
